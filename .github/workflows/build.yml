@@ -17,8 +17,8 @@ jobs:
 
       - name: Extract Project ZIP
         run: |
-          mkdir -p "Robot-Favce-Refux-Engine-v3"
-          unzip -o "Robot-Favce-Refux-Engine-v3.Zip" -d "Robot-Favce-Refux-Engine-v3"
+          mkdir -p "Robot-Favce-Refux-Engine-v3.Zip"
+          unzip -o "Robot-Favce-Refux-Engine-v3" -d "Robot-Favce-Refux-Engine-v3"
           if [ -f "Robot-Favce-Refux-Engine-v3/build.gradle.kts" ]; then
             cp -rn "Robot-Favce-Refux-Engine-v3"/* .
           else
